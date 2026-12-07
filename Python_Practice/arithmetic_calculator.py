@@ -74,18 +74,13 @@ def electricity_bill():
   units = float(input('Enter units consumed: '))
   if units < 0:
     print("Invalid units")
-
   elif units <= 100:
     bill = units * 5
-    print(f"Electricity Bill: ₹{bill:.2f}")
-
   elif units <= 200:
     bill = (100 * 5) + ((units - 100) * 7)
-    print(f"Electricity Bill: ₹{bill:.2f}")
-
   else:
     bill = (100 * 5) + (100 * 7) + ((units - 200) * 10)
-    print(f"Electricity Bill: ₹{bill:.2f}")
+  print(f"Electricity Bill: ₹{bill:.2f}")
 
 # electricity_bill() 
 
@@ -103,7 +98,6 @@ def electricity_bill():
 
 def bank_account():
   balance = 10000
-
   deposit = float(input('Enter the amount to deposit: '))
   withdraw = float(input('Enter the amount to withdraw: '))
   balance += deposit
