@@ -50,3 +50,6 @@ if username == reverse_text:
   print("Palindrome")
 else:
   print("Not Palindrome")
+
+
+fullname = 'Chaitanya'
