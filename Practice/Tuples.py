@@ -1,4 +1,10 @@
-#Tuples are immutable
+# A tuple is similar to a list, but it cannot be modified after creation.
+
+# Important properties:
+# - Ordered
+# - Immutable (cannot be modified)
+# - Allows duplicates
+# - Supports different data types
 
 marks = (40, 50, 35, 28)
 print(type(marks))
@@ -25,3 +31,17 @@ print(tup.count("A"))
 grade = ["C", "D", "A", "A", "B", "B", "A"]
 grade.sort()
 print(grade)
+
+#-------------------------------------------------
+# Exercise – Tuple Operations
+
+# Create a tuple containing five numbers.
+# - Print the first and last elements.
+# - Print the length.
+# - Find the maximum and minimum values.
+# - Try modifying one element and observe the error.
+
+numbers = (10, 20, 30, 40, 50)
+print(numbers[0], numbers[4])
+print(len(numbers))
+print(min(numbers), max(numbers))

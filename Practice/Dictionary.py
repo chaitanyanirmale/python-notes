@@ -84,3 +84,74 @@ x= int(input("Enter chem:"))
 marks.update({"chem: " : x})
 
 print(marks)
+
+
+#-------------------------------------------------
+employees = [
+  {"id": 1, "name": "Rahul", "salary": 25000},
+  {"id": 2, "name": "Priya", "salary": 30000},
+  {"id": 3, "name": "Aakash", "salary": 28000}
+]
+
+for employee in employees:
+  print(employee["name"], employee["salary"])
+
+#--------------------------------------------------
+# Exercise – Student Information System
+
+# Create a dictionary containing:
+# - name
+# - age
+# - course
+# - city
+# Then:
+# - Display student details.
+# - Update the city.
+# - Add an email address.
+# - Print all key-value pairs using a loop.
+
+student_details = {
+  'name': 'Ajinkya',
+  'age': 20,
+  'course': 'MCA',
+  'city': 'Pune'
+}
+
+print(student_details)
+student_details.update({'city': 'Mumbai'})
+student_details['email'] = 'ajinkya@test.com'
+
+for key, value in student_details.items():
+  print(key, ':', value)
+
+
+#--------------------------------------------------
+# Exercise – Employee Management System
+
+# Create a list of three employee dictionaries.
+
+# Each employee should contain:
+# - id
+# - name
+# - salary
+# Then:
+# - Display all employees.
+# - Find the employee with the highest salary.
+# - Calculate the average salary.
+
+employees = [
+  {"id": 1, "name": "Rahul", "salary": 25000},
+  {"id": 2, "name": "Priya", "salary": 30000},
+  {"id": 3, "name": "Aakash", "salary": 28000}
+]
+
+print(employees)
+
+total_salary = sum(employee["salary"] for employee in employees)
+
+average_salary = total_salary / len(employees)
+
+highest_salary = max(employees, key=lambda emp: emp["salary"])
+
+print(highest_salary["name"])
+print(average_salary)

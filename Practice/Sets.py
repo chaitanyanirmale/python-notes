@@ -1,4 +1,11 @@
 #Set is the collection of unordered items, each element in the set must be unique and immutable
+# A set stores unique values. Duplicate values are automatically removed.
+
+# Important properties:
+# - Unordered
+# - Mutable
+# - Does not allow duplicates
+# - No indexing
 
 nums = {1, 2, 3, 4, 5}
 print(nums)
@@ -34,8 +41,9 @@ print(marks.pop())
 set1 = {1, 2, 3}
 set2 = {3, 4, 5}
 
-print(set1.union(set2))
-print(set1.intersection(set2))
+print(set1.union(set2)) # combine both sets
+print(set1.intersection(set2)) # finds common elements
+print(set1.difference(set2)) # finds elements in first set but not in second
 
 
 #Practice 
@@ -43,3 +51,13 @@ print(set1.intersection(set2))
 subjects = {"Java", "Python", "C++", "Java", "JavaScript", "C","C++", "Python", "Java", "Python"}
 
 print("Classrooms needed by all students",len(subjects))
+
+#--------------------------------------------------
+# Exercise – Remove Duplicates
+
+# Given this list:
+numbers = [10, 20, 30, 20, 40, 10, 50, 30]
+
+# Convert it into a set to remove duplicates, then print the unique values.
+
+print(set(numbers))
